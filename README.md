@@ -1,4 +1,5 @@
-reactive Codebox hero section shader
+## Reactive Codebox hero section shader in Three.js
+Drag and drop component for any Next.js project
 
 
 
